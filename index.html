@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Bhabhi Rupak 🌸</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg,#ffe5ef,#fff5f7,#ffdce9);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    color: #754454;
+}
+
+.petal {
+    position: fixed;
+    top: -30px;
+    font-size: 22px;
+    animation: fall linear infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+}
+
+.card {
+    width: 100%;
+    max-width: 650px;
+    background: rgba(255,255,255,.85);
+    border: 2px solid #f7b8ce;
+    border-radius: 28px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(191,93,130,.18);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "🌸";
+    position: absolute;
+    top: 12px;
+    left: 15px;
+    font-size: 30px;
+}
+
+.card::after {
+    content: "🌷";
+    position: absolute;
+    bottom: 12px;
+    right: 15px;
+    font-size: 30px;
+}
+
+.small-title {
+    color: #d77b9c;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    color: #cf668e;
+    font-size: clamp(42px, 9vw, 65px);
+    font-weight: normal;
+}
+
+.subtitle {
+    color: #a86c82;
+    margin: 10px 0 25px;
+    font-size: 14px;
+}
+
+.flower {
+    font-size: 45px;
+    margin: 15px;
+}
+
+button {
+    border: none;
+    padding: 13px 27px;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#e78bab,#cc648c);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px #e9b1c6;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+#inside {
+    display: none;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.message {
+    background: #fff3f7;
+    padding: 23px;
+    border-radius: 20px;
+    margin: 20px 0;
+    line-height: 1.9;
+    font-size: 14px;
+    border: 1px dashed #e6a4bd;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #cf668e;
+    margin: 25px 0 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 13px;
+    margin: 20px 0;
+}
+
+.photo {
+    background: #ffe4ee;
+    border: 2px dashed #e4a1ba;
+    border-radius: 16px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #bd7893;
+    font-size: 13px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo input {
+    display: none;
+}
+
+.photo label {
+    cursor: pointer;
+    padding: 10px;
+}
+
+.surprise {
+    display: none;
+    margin-top: 20px;
+    background: #fff0f5;
+    border-radius: 18px;
+    padding: 20px;
+    animation: appear .8s ease;
+    line-height: 1.8;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #ba8296;
+}
+
+@media(max-width:480px) {
+    .card { padding: 30px 17px; }
+    .gallery { gap: 9px; }
+    .photo { height: 125px; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="petals"></div>
+
+<div class="container">
+<div class="card">
+
+    <!-- FRONT COVER -->
+    <div id="cover">
+
+        <div class="flower">🌸🌷🌸</div>
+
+        <p class="small-title">A SPECIAL DAY FOR A SPECIAL PERSON</p>
+
+        <h1>Happy Birthday</h1>
+        <h1>Bhabhi Rupak!</h1>
+
+        <p class="subtitle">
+            A little card filled with love, happiness and blessings 💗
+        </p>
+
+        <div class="flower">🎀 💐 🎀</div>
+
+        <button onclick="openCard()">
+            Open Your Birthday Card 💌
+        </button>
+
+    </div>
+
+
+    <!-- INSIDE CARD -->
+    <div id="inside">
+
+        <p class="small-title">WITH LOTS OF LOVE & RESPECT</p>
+
+        <div class="flower">🌷💗🌷</div>
+
+        <h1>Dear Bhabhi Rupak</h1>
+
+        <div class="message">
+
+            <p>Wishing you a very Happy Birthday! 🎂</p>
+
+            <br>
+
+            May your special day be filled with endless happiness,
+            beautiful memories, laughter and lots of love.
+
+            <br><br>
+
+            You deserve all the wonderful things life has to offer.
+            May every dream of yours come true and may your life
+            always be filled with peace, success and good health.
+
+            <br><br>
+
+            May you keep smiling and spreading happiness
+            wherever you go.
+
+            <br><br>
+
+            <b>Stay blessed, stay happy and keep shining always! 💗</b>
+
+        </div>
+
+        <h2 class="section-title">Beautiful Memories 📸</h2>
+
+        <p class="subtitle">
+            Add your favourite pictures here!
+        </p>
+
+        <!-- PHOTO GALLERY -->
+        <div class="gallery">
+
+            <div class="photo">
+                <label>
+                    🌸 Add Photo 1
+                    <input type="file" accept="image/*" onchange="addPhoto(this)">
+                </label>
+            </div>
+
+            <div class="photo">
+                <label>
+                    🌷 Add Photo 2
+                    <input type="file" accept="image/*" onchange="addPhoto(this)">
+                </label>
+            </div>
+
+            <div class="photo">
+                <label>
+                    💗 Add Photo 3
+                    <input type="file" accept="image/*" onchange="addPhoto(this)">
+                </label>
+            </div>
+
+            <div class="photo">
+                <label>
+                    🌹 Add Photo 4
+                    <input type="file" accept="image/*" onchange="addPhoto(this)">
+                </label>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">One More Surprise! 🎁</h2>
+
+        <button onclick="showSurprise()">
+            Click for a Surprise 💝
+        </button>
+
+        <div class="surprise" id="surprise">
+
+            <h2 style="font-family:'Great Vibes';font-size:35px;color:#ce668d;">
+                Lots of Love! 💗
+            </h2>
+
+            <p>
+                A beautiful person deserves a beautiful life.
+                May your days be as lovely as flowers
+                and your future as bright as sunshine.
+
+                <br><br>
+
+                Happy Birthday once again, Bhabhi! 🌸
+
+                <br><br>
+
+                With love and warm wishes,
+                <br>
+                Your family 💕
+            </p>
+
+        </div>
+
+        <div class="flower">🌸 🦋 🌷</div>
+
+        <div class="footer">
+            Made with love for Bhabhi Rupak 💗
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+
+<script>
+
+// OPEN CARD
+function openCard() {
+    document.getElementById("cover").style.display = "none";
+    document.getElementById("inside").style.display = "block";
+    window.scrollTo({top:0, behavior:"smooth"});
+}
+
+// PHOTO UPLOAD
+function addPhoto(input) {
+    if(input.files && input.files[0]) {
+        const reader = new FileReader();
+
+        reader.onload = function(e) {
+            const box = input.closest(".photo");
+            box.innerHTML = "";
+
+            const img = document.createElement("img");
+            img.src = e.target.result;
+
+            box.appendChild(img);
+        };
+
+        reader.readAsDataURL(input.files[0]);
+    }
+}
+
+// SURPRISE
+function showSurprise() {
+    const surprise = document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+    surprise.scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+
+    createPetals();
+}
+
+// FALLING FLOWERS
+function createPetals() {
+    const symbols = ["🌸","🌷","💗","🌹","✨","🦋"];
+
+    for(let i=0; i<25; i++) {
+        const petal = document.createElement("div");
+
+        petal.className = "petal";
+        petal.innerHTML = symbols[Math.floor(Math.random()*symbols.length)];
+
+        petal.style.left = Math.random()*100 + "vw";
+        petal.style.animationDuration = (3+Math.random()*5)+"s";
+        petal.style.animationDelay = Math.random()*2+"s";
+
+        document.getElementById("petals").appendChild(petal);
+
+        setTimeout(() => petal.remove(), 9000);
+    }
+}
+
+// BACKGROUND FLOWERS
+setInterval(createPetals, 3500);
+
+</script>
+
+</body>
+</html>
